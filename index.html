@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore — A melhor tech na sua mão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <div class="navbar__logo" onclick="Router.navigate('home')">
+        ⚡ Tech<em>Store</em>
+      </div>
+
+      <div class="nav-links">
+        <button class="nav-link" data-route="home"    onclick="Router.navigate('home')">Início</button>
+        <button class="nav-link" data-route="produtos" onclick="Router.navigate('produtos')">Produtos</button>
+        <button class="nav-link" data-route="pedidos" onclick="Router.navigate('pedidos')">Pedidos</button>
+        <button class="nav-link" data-route="admin" onclick="Router.navigate('admin')">Admin</button>
+      </div>
+
+      <div class="navbar__right">
+        <button class="cart-btn" onclick="Router.navigate('carrinho')">
+          🛒
+          <span class="cart-badge"></span>
+        </button>
+        <div class="nav-user"></div>
+      </div>
+    </div>
+  </nav>
+
+  <div id="app"></div>
+
+  <footer>
+    <p>© 2026 TechStore · Feito com JS puro, HTML e CSS · Cache via localStorage</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
